@@ -120,6 +120,34 @@ def product_alerts(data, days=7, drop_limit=15):
     return alerts
 
 
+def backtest_accuracy(values, test_size=3):
+    """Purane data ke aakhri din chhodkar model ko sikhata hai,
+    phir un chhode hue dinon par andaza laga kar galti nikalta hai.
+    MAE = average galti (rupaye me)
+    MAPE = average galti (percent me). Jitna kam, utna accurate."""
+    values = np.asarray(values, dtype=float)
+    if len(values) < test_size + 3:
+        return None
+
+    train = values[:-test_size]
+    actual = values[-test_size:]
+
+    x = np.arange(len(train))
+    slope, intercept = np.polyfit(x, train, 1)
+    future_x = np.arange(len(train), len(train) + test_size)
+    predicted = slope * future_x + intercept
+
+    mae = np.mean(np.abs(actual - predicted))
+    nonzero = actual != 0
+    mape = np.mean(np.abs((actual[nonzero] - predicted[nonzero]) / actual[nonzero])) * 100
+
+    return {
+        "MAE": round(float(mae), 2),
+        "MAPE": round(float(mape), 2),
+        "Test days": int(test_size),
+    }
+
+
 def get_insights(data, result, products):
     """Simple bhasha me suggestions."""
     tips = []
@@ -228,6 +256,27 @@ future_df = pd.DataFrame(
     {"Step": [f"Next {i + 1} {label}" for i in range(steps)], "Predicted Sales": future}
 )
 st.table(future_df)
+
+# Prediction ki accuracy
+st.subheader("Prediction ki Accuracy")
+if has_date:
+    acc_series = daily_sales(data)["Sales"].values
+    acc_label = "din"
+else:
+    acc_series = data["Sales"].values
+    acc_label = "row"
+
+acc = backtest_accuracy(acc_series, test_size=3)
+if acc is None:
+    st.info(f"Accuracy nikalne ke liye kam se kam 6 {acc_label} ka data chahiye.")
+else:
+    a1, a2 = st.columns(2)
+    a1.metric("Average galti (MAE)", f"₹{acc['MAE']}")
+    a2.metric("Galti percent me (MAPE)", f"{acc['MAPE']}%")
+    st.caption(
+        f"Model ne aakhri {acc['Test days']} {acc_label} chhodkar sikha, "
+        "phir unka andaza laga kar check kiya. MAPE jitna kam, prediction utna sahi."
+    )
 
 # Mahine ke hisaab se analysis
 monthly = monthly_summary(data)
