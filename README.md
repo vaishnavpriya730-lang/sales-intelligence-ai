@@ -44,11 +44,11 @@ Date,Product,Quantity,Price,Sales
 4. Browser me khulne wale page par `sales.csv` upload karo.
 
 ## Screenshots
-![Dashboard](screenshot1.png)
-![Product wise Sales](screenshot2.png)
-![Prediction and Alerts](screenshot3.png)
-![Screenshot 4](screenshot4.png)
-![Screenshot 5](screenshot5.png)
+![Dashboard](screenshot1.jpg)
+![Product wise Sales](screenshot2.jpg)
+![Prediction and Alerts](screenshot3.jpg)
+![Screenshot 4](screenshot4.jpg)
+![Screenshot 5](screenshot5.jpg)
 
 ## Aage ka plan
 
