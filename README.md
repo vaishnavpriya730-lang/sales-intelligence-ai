@@ -1,4 +1,5 @@
 # 📈 Sales Intelligence AI
+https://sales-intelligence-ai-dpjkec2xbttbbxfmehhanv.streamlit.app
 
 Dukaan ka sales data CSV me upload karo, aur turant insights, trend, product analysis, chetavani aur agle din ka andaza paao.
 
