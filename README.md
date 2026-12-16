@@ -47,19 +47,19 @@ Date,Product,Quantity,Price,Sales
 
 **Dashboard:** upar ke numbers aur sales trend.
 
-![Dashboard](screenshot1.png)
+[Dashboard](screenshot1.png)
 
 **Product wise Sales:** kaun sa product sabse zyada bik raha hai.
 
-![Product wise Sales](screenshot2.png)
+[Product wise Sales](screenshot2.png)
 
 **Prediction aur Chetavani:** agle din ka andaza aur product ki chetavani.
 
-![Prediction and Alerts](screenshot3.png)
+[Prediction and Alerts](screenshot3.png)
 
-![Screenshot 4](screenshot4.png)
+[Screenshot 4](screenshot4.png)
 
-![Screenshot 5](screenshot5.png)
+[Screenshot 5](screenshot5.png)
 
 ## Aage ka plan
 
