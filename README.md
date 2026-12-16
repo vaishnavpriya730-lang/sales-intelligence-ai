@@ -12,7 +12,7 @@ Dukaan ka sales data CSV me upload karo, aur turant insights, trend, product ana
 - Mahine ke hisaab se sales aur growth %
 - Chetavani: agar kisi product ki sale pichle 7 din me 15% se zyada gir jaye
 - Agle din ka andaza (trend line se) aur CSV download
-
+- Prediction accuracy check (MAE aur MAPE) dikhata hai
 ## Technology
 
 - Python
