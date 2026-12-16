@@ -45,7 +45,17 @@ Date,Product,Quantity,Price,Sales
 
 ## Screenshots
 
-_(Yahan app ka screenshot daalo)_
+**Dashboard:** upar ke numbers aur sales trend.
+
+![Dashboard](Screenshot%202026-12-16%20170202.png)
+
+**Product wise Sales:** kaun sa product sabse zyada bik raha hai.
+
+![Product wise Sales](Screenshot%202026-12-16%20170329.png)
+
+**Prediction aur Chetavani:** agle din ka andaza aur product ki chetavani.
+
+![Prediction and Alerts](Screenshot%202026-12-16%20170406.png)
 
 ## Aage ka plan
 
