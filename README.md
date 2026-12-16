@@ -44,22 +44,11 @@ Date,Product,Quantity,Price,Sales
 4. Browser me khulne wale page par `sales.csv` upload karo.
 
 ## Screenshots
-
-**Dashboard:** upar ke numbers aur sales trend.
-
-[Dashboard](screenshot1.png)
-
-**Product wise Sales:** kaun sa product sabse zyada bik raha hai.
-
-[Product wise Sales](screenshot2.png)
-
-**Prediction aur Chetavani:** agle din ka andaza aur product ki chetavani.
-
-[Prediction and Alerts](screenshot3.png)
-
-[Screenshot 4](screenshot4.png)
-
-[Screenshot 5](screenshot5.png)
+![Dashboard](screenshot1.png.jpg)
+![Product wise Sales](screenshot2.png.jpg)
+![Prediction and Alerts](screenshot3.png.jpg)
+![Screenshot 4](screenshot4.png.jpg)
+![Screenshot 5](screenshot5.png.jpg)
 
 ## Aage ka plan
 
